@@ -1,0 +1,19 @@
+{
+  "name": "luau-obfuscator-api",
+  "version": "1.0.0",
+  "description": "Public API for Luau/Roblox script obfuscation — lexing, parsing, renaming, string encoding, control-flow scrambling, and VM (stack/register) virtualization.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@vercel/node": "^3.2.0",
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.4",
+    "vercel": "^37.0.0"
+  }
+}
